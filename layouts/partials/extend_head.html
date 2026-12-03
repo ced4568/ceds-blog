@@ -33,7 +33,7 @@
   third-party services like Google Analytics.
   - trackPageView: records each page load
   - enableLinkTracking: records outbound link clicks
-  - setSiteId('1'): identifies this site in the Matomo dashboard
+  - setSiteId('2'): identifies this site in the Matomo dashboard
   The script is loaded asynchronously (g.async=true) so it does
   not block page rendering.
 ============================================================= -->
@@ -44,7 +44,7 @@
   (function() {
     var u="//analytics.synthossystems.com/";
     _paq.push(['setTrackerUrl', u+'matomo.php']);
-    _paq.push(['setSiteId', '1']);
+    _paq.push(['setSiteId', '2']);
     var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
     g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
   })();
