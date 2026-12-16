@@ -35,11 +35,11 @@ That part took about four seconds.
 
 If you read my [NOC dashboard post](/posts/grafana-prometheus-homelab-noc/), you know monitoring is my thing. And a NAS is the one box in your house that you really want to know about *before* it has a bad day.
 
-So the first app is **Fygo Monitor**: Prometheus and Grafana, packaged so you install it from the App Center, open it from the desktop, and a NAS dashboard is already there. CPU, memory, volumes, disk I/O, network, ZFS, and Docker containers if you want them.
+So the first app is **NAS Pulse**: Prometheus and Grafana, packaged so you install it from the App Center, open it from the desktop, and a NAS dashboard is already there. CPU, memory, volumes, disk I/O, network, ZFS, and Docker containers if you want them.
 
 No YAML. No "now go add a data source". Install, set a password, done.
 
-![The Fygo Monitor NAS Overview dashboard running on my FygoOS test VM](/images/fygoos-monitor-dashboard.png)
+![The NAS Pulse dashboard running on my FygoOS test VM](/images/fygoos-monitor-dashboard.png)
 
 *The real thing, running on my FygoOS test VM.*
 
@@ -67,7 +67,7 @@ You build the package with their CLI:
 fygopack build --directory monitor
 ```
 
-And you get `fygo-monitor.fpk`.
+And you get `nas-pulse.fpk`.
 
 *On paper.* Hold that thought.
 
@@ -85,7 +85,7 @@ A monitoring app on a NAS is a guest in somebody's house. It sits next to their 
 
 **Pinned image versions.** No `latest`. An app that changes under you on a random Tuesday is not an app, it is a surprise.
 
-![Fygo Monitor architecture: four containers, one open port](/images/fygoos-monitor-architecture.png)
+![NAS Pulse architecture: four containers, one open port](/images/fygoos-monitor-architecture.png)
 
 **Everything written down.** The repo has a `PERMISSIONS.md` that lists every mount, why it is there, and what I tried in order to remove it. If I am asking for access to your NAS you should be able to read exactly what and why.
 
